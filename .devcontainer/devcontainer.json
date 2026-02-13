@@ -1,9 +1,6 @@
 {
   "name": "Java 25",
   "image": "mcr.microsoft.com/devcontainers/java:25",
-  "features": {
-    "ghcr.io/devcontainers-extra/features/starship:1": {}
-  },
   "customizations": {
     "vscode": {
       "extensions": [
